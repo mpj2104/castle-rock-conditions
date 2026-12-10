@@ -3,8 +3,8 @@
   "stationName": "Ben Lomond RAWS",
   "source": "Synoptic Weather API archive",
   "timezone": "America/Los_Angeles",
-  "generatedAt": "2026-12-10T09:58:53.836Z",
-  "latestObservationAt": "2026-12-10T09:50:00Z",
+  "generatedAt": "2026-12-10T10:58:51.753Z",
+  "latestObservationAt": "2026-12-10T10:50:00Z",
   "metrics": {
     "temperatureTargetF": 60,
     "humidityTargetPct": 35
@@ -133,8 +133,8 @@
     {
       "file": "2026-12.json",
       "start": "2026-12-01T00:50:00Z",
-      "end": "2026-12-10T09:50:00Z",
-      "count": 226
+      "end": "2026-12-10T10:50:00Z",
+      "count": 227
     }
   ]
 }
