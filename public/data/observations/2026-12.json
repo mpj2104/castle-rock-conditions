@@ -5220,5 +5220,19 @@
     "windDirectionCardinal": "NE",
     "precipAccumIn": 16.61,
     "hourlyPrecipIn": 0
+  },
+  {
+    "timestamp": "2026-12-16T13:50:00Z",
+    "stationId": "BNDC1",
+    "source": "synoptic",
+    "temperatureF": 52,
+    "humidityPct": 14,
+    "fuelMoisturePct": 7,
+    "windSpeedMph": 0,
+    "windGustMph": 8,
+    "windDirectionDeg": 11,
+    "windDirectionCardinal": "N",
+    "precipAccumIn": 16.61,
+    "hourlyPrecipIn": 0
   }
 ]
