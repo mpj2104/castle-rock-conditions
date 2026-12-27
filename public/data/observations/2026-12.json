@@ -8734,5 +8734,19 @@
     "windDirectionCardinal": "W",
     "precipAccumIn": 21.74,
     "hourlyPrecipIn": 0.26
+  },
+  {
+    "timestamp": "2026-12-27T00:50:00Z",
+    "stationId": "BNDC1",
+    "source": "synoptic",
+    "temperatureF": 46,
+    "humidityPct": 100,
+    "fuelMoisturePct": 26.6,
+    "windSpeedMph": 6,
+    "windGustMph": 14,
+    "windDirectionDeg": 295,
+    "windDirectionCardinal": "WNW",
+    "precipAccumIn": 21.78,
+    "hourlyPrecipIn": 0.04
   }
 ]
