@@ -432,5 +432,19 @@
     "windDirectionCardinal": "NW",
     "precipAccumIn": 30.01,
     "hourlyPrecipIn": 0
+  },
+  {
+    "timestamp": "2027-01-02T07:50:00Z",
+    "stationId": "BNDC1",
+    "source": "synoptic",
+    "temperatureF": 41,
+    "humidityPct": 98,
+    "fuelMoisturePct": 26.9,
+    "windSpeedMph": 9,
+    "windGustMph": 25,
+    "windDirectionDeg": 317,
+    "windDirectionCardinal": "NW",
+    "precipAccumIn": 30.02,
+    "hourlyPrecipIn": 0.01
   }
 ]
